@@ -1,0 +1,58 @@
+# Problem 1: Calculate the total bill amount
+
+# Given values
+num_notebooks = 3
+cost_notebook = 45
+num_pens = 2
+cost_pen = 20
+
+# Calculate total cost for each item
+total_notebooks = num_notebooks * cost_notebook
+total_pens = num_pens * cost_pen
+
+# Calculate the total bill amount
+total_bill = total_notebooks + total_pens
+
+# Print the result
+print(f"Total bill amount: ₹{total_bill}")
+
+#------------------------------------------
+
+# Problem 2
+# Employee earnings details
+basic_salary = 25000
+hra_rate = 0.20  # 20%
+bonus = 5000
+
+# 1. Calculate the HRA
+hra = basic_salary * hra_rate
+
+# 2. Calculate the total monthly salary
+total_salary = basic_salary + hra + bonus
+
+# Display the results
+print(f"1. Calculated HRA: ₹{hra:,.2f}")
+print(f"2. Calculated Total Monthly Salary: ₹{total_salary:,.2f}")
+
+
+
+#-----------------------------------------------
+
+# Problem 3
+# Given values
+total_students = 125
+students_per_class = 30
+
+# 1. How many full classes can be formed?
+# Use floor division (//) to get the whole number part of the division
+full_classes = total_students // students_per_class
+
+# 2. How many students will remain without a class?
+# Use modulo (%) to get the remainder
+remaining_students = total_students % students_per_class
+
+# Output the results
+print(f"Number of full classes: {full_classes}")
+print(f"Number of remaining students: {remaining_students}")
+
+
